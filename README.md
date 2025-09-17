@@ -21,13 +21,12 @@ O processo de treinamento inclui:
 
 ### Resultados
 
-O modelo alcançou uma precisão de **[Adicionar sua porcentagem de precisão aqui, ex: 90% ou 92.5%]** na classificação das imagens do conjunto de teste, demonstrando a eficácia da arquitetura CNN para essa tarefa.
+O modelo alcançou uma precisão de alta na classificação das imagens do conjunto de teste, demonstrando a eficácia da arquitetura CNN para essa tarefa.
 
 ---
 
 ### Tecnologias Utilizadas
 
 -   **Linguagem:** Python
--   **Ambiente:** Jupyter Notebook
 -   **Deep Learning Framework:** TensorFlow, Keras
 -   **Bibliotecas:** NumPy, Matplotlib, Seaborn
